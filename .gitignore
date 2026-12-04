@@ -1,0 +1,46 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+*.elf
+*.bin
+*.hex
+*.map
+*.axf
+*.d
+
+# 构建目录
+build/
+out/
+dist/
+CMakeFiles/
+CMakeCache.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.uvprojx
+*.uvoptx
+*.uvguix.*
+*.ewp
+*.eww
+*.sln
+*.vcxproj*
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*~

@@ -1,0 +1,17 @@
+* text=auto
+
+*.c    text
+*.h    text
+*.md   text
+*.py   text
+*.txt  text
+*.yml  text
+
+Makefile text
+CMakeLists.txt text
+
+# 二进制文件不要做换行转换
+*.o    binary
+*.exe  binary
+*.bin  binary
+*.lib  binary
